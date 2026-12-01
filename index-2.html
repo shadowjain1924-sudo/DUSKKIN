@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DUSKKIN | Websites for restaurants, gyms and shops</title>
+<meta name="description" content="DUSKKIN designs and develops modern, mobile-friendly websites for restaurants, gyms, shops and growing local businesses.">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://shadowjain1924-sudo.github.io/DUSKKIN/">
+<meta name="author" content="DUSKKIN">
+<meta property="og:site_name" content="DUSKKIN">
+<meta property="og:title" content="DUSKKIN | Digital experiences. Built for growth.">
+<meta property="og:description" content="Modern, mobile-friendly websites for restaurants, gyms, shops and growing local businesses.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shadowjain1924-sudo.github.io/DUSKKIN/">
+<meta property="og:image" content="https://shadowjain1924-sudo.github.io/DUSKKIN/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DUSKKIN wordmark on a dark background with a gold rising sun">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DUSKKIN | Digital experiences. Built for growth.">
+<meta name="twitter:description" content="Modern, mobile-friendly websites for restaurants, gyms, shops and growing local businesses.">
+<meta name="twitter:image" content="https://shadowjain1924-sudo.github.io/DUSKKIN/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "DUSKKIN",
+  "description": "Modern, mobile-friendly websites for restaurants, gyms, shops and growing local businesses.",
+  "url": "https://shadowjain1924-sudo.github.io/DUSKKIN/",
+  "image": "https://shadowjain1924-sudo.github.io/DUSKKIN/og-image.png",
+  "telephone": "+917634844125",
+  "founder": { "@type": "Person", "name": "Shadow Jain" },
+  "areaServed": "IN",
+  "address": { "@type": "PostalAddress", "addressRegion": "Bihar", "addressCountry": "IN" }
+}
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Ctext x='32' y='45' font-size='40' text-anchor='middle' font-family='Georgia,serif' fill='%23A58B62'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    /* Brand palette: Obsidian, Ivory, Muted Gold, Grey */
+    --obsidian:#111111;
+    --ivory:#F4F0E8;
+    --gold:#A58B62;
+    --gold-ink:#7A6240;   /* darker gold, readable on ivory */
+    --grey:#777777;
+    --serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
+    --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    --pad:clamp(1.25rem,5vw,4rem);
+    --max:1180px;
+    --hh:4.5rem;
+  }
+
+  *{box-sizing:border-box;margin:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{font-family:var(--sans);background:var(--obsidian);color:var(--ivory);line-height:1.65;font-size:1rem}
+  body.menu-open{overflow:hidden}
+  a{color:inherit}
+  ul,ol{list-style:none;padding:0}
+  h1,h2,h3,h4{font-family:var(--serif);font-weight:400;font-optical-sizing:auto}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .light :focus-visible{outline-color:var(--gold-ink)}
+
+  .wrap{width:min(100% - 2 * var(--pad), var(--max));margin-inline:auto}
+  .skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#111;padding:.75rem 1rem;z-index:100}
+  .skip:focus{left:0}
+
+  /* Section colour contexts */
+  .dark{--bg:var(--obsidian);--fg:var(--ivory);--soft:#B8B2A7;--line:rgba(244,240,232,.2);--accent:var(--gold)}
+  .light{--bg:var(--ivory);--fg:var(--obsidian);--soft:#4F4B44;--line:rgba(17,17,17,.22);--accent:var(--gold-ink)}
+  .sec{background:var(--bg);color:var(--fg);padding-block:clamp(4rem,9vw,8rem)}
+  section[id]{scroll-margin-top:var(--hh)}
+
+  h2{font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.08;letter-spacing:-.01em}
+  h3{font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.2}
+  .lede{color:var(--soft);max-width:56ch;margin-top:1.25rem;font-size:1.05rem}
+  .sec-head{max-width:46rem}
+
+  /* Buttons */
+  .btn{display:inline-block;padding:.85rem 1.6rem;border-radius:999px;font-weight:700;font-size:.97rem;text-decoration:none;
+       background:var(--gold);color:#111;border:1px solid var(--gold);cursor:pointer;font-family:inherit;
+       transition:background-color .2s,color .2s,border-color .2s}
+  .btn:hover{background:var(--ivory);border-color:var(--ivory)}
+  .btn-ghost{background:transparent;color:var(--ivory);border-color:rgba(244,240,232,.45)}
+  .btn-ghost:hover{background:var(--ivory);color:#111}
+  .btn-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.75rem}
+
+  /* Header */
+  .site-header{position:sticky;top:0;z-index:50;height:var(--hh);background:#111111;border-bottom:1px solid rgba(244,240,232,.14)}
+  .bar-in{height:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+  .brand{font-family:var(--serif);font-size:1.55rem;font-weight:500;letter-spacing:.08em;text-decoration:none;color:var(--ivory)}
+  .brand sup{font-size:.45em;margin-left:.15em;color:var(--gold);vertical-align:super}
+  #site-nav{display:flex;align-items:center;gap:2rem}
+  #site-nav ul{display:flex;gap:1.6rem}
+  #site-nav .l{text-decoration:none;font-size:.95rem;font-weight:500;color:#D9D4C9;transition:color .2s}
+  #site-nav .l:hover{color:var(--gold)}
+  .menu-btn{display:none;background:transparent;border:1px solid rgba(244,240,232,.45);color:var(--ivory);
+            border-radius:999px;padding:.5rem 1.1rem;font:600 .9rem var(--sans);cursor:pointer}
+
+  /* Hero */
+  .hero{min-height:calc(100svh - var(--hh));display:flex;flex-direction:column;justify-content:space-between;
+        padding-top:clamp(3rem,8vw,6.5rem);overflow:hidden}
+  .hero-copy{display:grid;grid-template-columns:1.5fr 1fr;gap:2rem 4rem;align-items:end}
+  .hero h1{font-size:clamp(2.7rem,6.6vw,5.9rem);line-height:1.02;letter-spacing:-.02em;font-weight:400}
+  .hero-side p{color:#C9C4B9;max-width:40ch}
+  .stage{--wm:clamp(3.2rem,16.5vw,14rem);position:relative;margin-top:clamp(2.5rem,6vw,5rem);
+         height:calc(var(--wm) * .92);overflow:hidden;border-bottom:1px solid var(--gold)}
+  .sun{position:absolute;left:50%;bottom:0;width:calc(var(--wm) * 1.7);aspect-ratio:1;border-radius:50%;
+       background:rgba(165,139,98,.6);transform:translate(-50%,50%);animation:sunrise 2.2s cubic-bezier(.2,.7,.2,1) both}
+  .wordmark{position:absolute;left:50%;bottom:0;transform:translateX(-50%);display:flex;white-space:nowrap;
+            font-family:var(--serif);font-weight:500;font-size:var(--wm);line-height:.78;letter-spacing:-.02em;color:var(--ivory)}
+  .wordmark span{display:block;animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+  .wordmark span:nth-child(1){animation-delay:.35s}
+  .wordmark span:nth-child(2){animation-delay:.43s}
+  .wordmark span:nth-child(3){animation-delay:.51s}
+  .wordmark span:nth-child(4){animation-delay:.59s}
+  .wordmark span:nth-child(5){animation-delay:.67s}
+  .wordmark span:nth-child(6){animation-delay:.75s}
+  .wordmark span:nth-child(7){animation-delay:.83s}
+  @keyframes rise{from{opacity:0;transform:translateY(45%)}to{opacity:1;transform:none}}
+  @keyframes sunrise{from{transform:translate(-50%,108%)}to{transform:translate(-50%,50%)}}
+
+  /* Ruled rows (services, pricing, family) */
+  .rows{margin-top:3rem;border-bottom:1px solid var(--line)}
+  .row{display:grid;grid-template-columns:1.1fr 1.2fr 1.2fr;gap:.6rem 2.5rem;padding:2rem 0;border-top:1px solid var(--line);align-items:baseline}
+  .row h3{font-size:clamp(1.5rem,2.8vw,2.2rem)}
+  .row .soft{color:var(--soft)}
+  .price{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--accent)}
+  .note{color:var(--soft);font-size:.95rem;margin-top:1.5rem;max-width:62ch}
+
+  /* Work */
+  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:3.5rem}
+  .work figcaption{margin-top:1.1rem}
+  .work figcaption h3{display:inline;font-size:1.45rem;margin-right:.6rem}
+  .tag{display:inline-block;font-size:.78rem;font-weight:600;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:.12rem .65rem;vertical-align:.2em}
+  .work figcaption p{color:var(--soft);margin-top:.5rem;font-size:.97rem}
+  .shot{container-type:inline-size;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--mbg);color:var(--mfg);
+        border:1px solid var(--line);display:flex;flex-direction:column}
+  .shot .bar{display:flex;gap:1.6cqi;padding:2.6cqi 3.4cqi;background:rgba(128,128,128,.2)}
+  .shot .bar i{width:2.2cqi;height:2.2cqi;border-radius:50%;background:currentColor;opacity:.45}
+  .mini{padding:5cqi 6cqi;display:grid;gap:5cqi;flex:1;align-content:start}
+  .mnav{display:flex;align-items:center;gap:3cqi;font-size:3.4cqi}
+  .mnav b{margin-right:auto;font-family:var(--serif);font-size:4.2cqi;font-weight:500}
+  .mnav span{width:8cqi;height:1.2cqi;background:currentColor;opacity:.4;border-radius:2px}
+  .mhero h4{font-family:var(--mfont);font-size:9.5cqi;line-height:1.05;font-weight:var(--mweight);max-width:13ch;margin-bottom:3.5cqi}
+  .mbtn{display:inline-block;background:var(--macc);color:var(--mbtn);font-size:3.2cqi;font-weight:700;padding:1.8cqi 4cqi;border-radius:99px}
+  .mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:3cqi}
+  .mgrid div{background:var(--mcard);border-radius:6px;padding:4cqi 3cqi;font-size:3.2cqi;font-weight:600;min-height:15cqi}
+  .t-rest{--mbg:#2A1714;--mfg:#F3E6D3;--macc:#C8763A;--mbtn:#1A0E0C;--mcard:#3B2520;--mfont:var(--serif);--mweight:500}
+  .t-fit{--mbg:#181A1D;--mfg:#F2F2F2;--macc:#E8553D;--mbtn:#111;--mcard:#262A2E;--mfont:var(--sans);--mweight:800}
+  .t-store{--mbg:#EFE9DD;--mfg:#1B1B1B;--macc:#1B1B1B;--mbtn:#F4F0E8;--mcard:#DDD5C4;--mfont:var(--serif);--mweight:500}
+
+  /* About */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:3rem 5rem}
+  .about p{margin-top:1.25rem;color:var(--soft);max-width:52ch}
+  .tagline{font-family:var(--serif);font-style:italic;font-size:clamp(2rem,4.4vw,3.5rem);line-height:1.15;color:var(--accent);align-self:center}
+
+  /* Why + process */
+  .why li{padding:1.05rem 0;border-top:1px solid var(--line)}
+  .why li:last-child{border-bottom:1px solid var(--line)}
+  .steps{counter-reset:s}
+  .steps li{counter-increment:s;display:grid;grid-template-columns:3rem 1fr;gap:.2rem 1rem;padding:1.4rem 0;border-top:1px solid var(--line)}
+  .steps li:last-child{border-bottom:1px solid var(--line)}
+  .steps li::before{content:counter(s);grid-row:1 / span 2;font-family:var(--serif);font-size:2.2rem;line-height:1;color:var(--accent)}
+  .steps h4{font-size:1.4rem}
+  .steps p{color:var(--soft)}
+  .col-title{margin-bottom:1.5rem;font-size:clamp(1.7rem,3.2vw,2.5rem)}
+
+  /* Contact */
+  .contact-info a.num{display:inline-block;margin-top:1.5rem;font-family:var(--serif);font-size:1.6rem;text-decoration:none;border-bottom:1px solid var(--gold)}
+  form{display:block}
+  .field{display:grid;gap:.4rem;margin-bottom:1.5rem}
+  label{font-weight:600;font-size:.95rem}
+  input,select,textarea{font:inherit;color:var(--ivory);background:transparent;border:0;border-bottom:1px solid rgba(244,240,232,.5);
+                        border-radius:0;padding:.6rem 0;width:100%}
+  textarea{resize:vertical;min-height:7rem}
+  select option{color:#111;background:#fff}
+  input::placeholder,textarea::placeholder{color:#8F8A81}
+  input:focus-visible,select:focus-visible,textarea:focus-visible{outline-offset:6px}
+  [aria-invalid="true"]{border-bottom-color:#FF9B8A}
+  .err{color:#FF9B8A;font-size:.9rem}
+  .status{margin-top:1rem;color:var(--soft);min-height:1.6em}
+
+  /* Footer */
+  footer{background:var(--obsidian);color:var(--ivory);border-top:1px solid rgba(244,240,232,.18);padding-block:3rem}
+  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2rem}
+  .foot p{color:#B8B2A7;font-size:.95rem;margin-top:.5rem}
+  .foot ul{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
+  .foot a{text-decoration:none;color:#D9D4C9}
+  .foot a:hover{color:var(--gold)}
+  .legal{margin-top:2.5rem;color:#8F8A81;font-size:.88rem}
+
+  /* Responsive */
+  @media (max-width:960px){
+    .work-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:860px){
+    .menu-btn{display:inline-block}
+    #site-nav{display:none;position:fixed;top:var(--hh);left:0;right:0;bottom:0;height:calc(100dvh - var(--hh));z-index:60;-webkit-overflow-scrolling:touch;background:var(--obsidian);flex-direction:column;align-items:stretch;
+              justify-content:flex-start;gap:2rem;padding:1.5rem var(--pad) 3rem;overflow:auto}
+    #site-nav.open{display:flex}
+    #site-nav ul{flex-direction:column;gap:0}
+    #site-nav .l{display:block;font-family:var(--serif);font-size:1.9rem;color:var(--ivory);padding:.9rem 0;border-bottom:1px solid rgba(244,240,232,.18)}
+    #site-nav .btn{text-align:center}
+    .hero-copy{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr}
+    .row{grid-template-columns:1fr;padding:1.6rem 0}
+  }
+  @media (max-width:620px){
+    .work-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none !important;transition:none !important}
+  }
+
+  /* ---- Added: active nav, demo links, FAQ, floating WhatsApp ---- */
+  #site-nav .l[aria-current="true"]{color:var(--gold)}
+  .shot-link{display:block;text-decoration:none;color:inherit;border-radius:10px;transition:transform .25s}
+  .shot-link:hover{transform:translateY(-4px)}
+  .shot-link:focus-visible{outline-offset:5px}
+  .demo-link{display:inline-block;margin-top:.8rem;font-weight:700;font-size:.95rem;color:var(--accent);
+             text-decoration:none;border-bottom:1px solid var(--accent)}
+  .demo-link:hover{color:var(--ivory);border-color:var(--ivory)}
+
+  #contact{border-top:1px solid rgba(244,240,232,.18)}
+  .offer{margin-top:2rem;display:inline-block;border:1px solid var(--accent);color:var(--fg);border-radius:999px;padding:.55rem 1.2rem;font-size:.97rem}
+  .offer b{color:var(--accent)}
+  .faq{margin-top:3rem;border-bottom:1px solid var(--line);max-width:52rem}
+  .faq details{border-top:1px solid var(--line)}
+  .faq summary{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;cursor:pointer;
+               padding:1.3rem 0;font-family:var(--serif);font-size:clamp(1.2rem,2.2vw,1.55rem);line-height:1.25;list-style:none}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font-family:var(--sans);font-size:1.6rem;line-height:1;color:var(--accent);transition:transform .2s}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq details p{color:var(--soft);padding-bottom:1.4rem;max-width:56ch}
+
+  .wa-float{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:40;
+            background:var(--gold);color:#111;font-weight:700;font-size:.95rem;text-decoration:none;
+            padding:.8rem 1.25rem;border-radius:999px;box-shadow:0 6px 24px rgba(0,0,0,.45);
+            transition:opacity .2s,transform .2s,background-color .2s}
+  .wa-float:hover{background:var(--ivory)}
+  .wa-float.away{opacity:0;pointer-events:none;transform:translateY(8px)}
+
+  .foot-contact a{display:block;margin-top:.35rem}
+  .foot-contact a.num{font-family:var(--serif);font-size:1.25rem;color:var(--ivory)}
+  .noscript{background:var(--gold);color:#111;padding:.75rem var(--pad);text-align:center;font-weight:600}
+
+  /* ---- Concept demos (open full screen inside this same page) ---- */
+  body.demo-open{overflow:hidden}
+  .demo{position:fixed;inset:0;z-index:80;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+        background:var(--d-bg);color:var(--d-fg);font-family:var(--sans);line-height:1.65}
+  .demo[hidden]{display:none}
+  .demo [id]{scroll-margin-top:3.6rem}
+  .demo:focus{outline:none}
+  .demo :focus-visible{outline:2px solid var(--d-acc);outline-offset:3px}
+  .demo h1,.demo h2,.demo h3{font-family:var(--d-hf);font-weight:var(--d-hw);line-height:1.08}
+  .demo h3{font-size:1.35rem}
+  .d-rest{--d-bg:#2A1714;--d-fg:#F3E6D3;--d-soft:#CDB9A3;--d-acc:#C8763A;--d-btn:#1A0E0C;--d-card:#3B2520;--d-line:rgba(243,230,211,.2);--d-hf:var(--serif);--d-hw:500}
+  .d-fit{--d-bg:#181A1D;--d-fg:#F2F2F2;--d-soft:#B4B8BD;--d-acc:#E8553D;--d-btn:#111;--d-card:#262A2E;--d-line:rgba(242,242,242,.18);--d-hf:var(--sans);--d-hw:800}
+  .d-store{--d-bg:#EFE9DD;--d-fg:#1B1B1B;--d-soft:#4F4B44;--d-acc:#1B1B1B;--d-btn:#F4F0E8;--d-card:#DDD5C4;--d-line:rgba(27,27,27,.22);--d-hf:var(--serif);--d-hw:500}
+  .dm-wrap{width:min(100% - 2 * var(--pad), 1100px);margin-inline:auto}
+  .dm-bar{position:sticky;top:0;z-index:5;background:#111;color:#F4F0E8;font-size:.9rem;padding:.7rem 0}
+  .dm-bar .dm-wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.3rem 1rem}
+  .dm-bar a{color:#A58B62;font-weight:700;text-decoration:none;border-bottom:1px solid #A58B62}
+  .dm-top{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 0;border-bottom:1px solid var(--d-line)}
+  .dm-logo{font-family:var(--d-hf);font-size:1.35rem;font-weight:var(--d-hw);text-decoration:none}
+  .dm-top ul{display:flex;gap:1.4rem}
+  .dm-l{text-decoration:none;font-size:.95rem;font-weight:500;opacity:.85}
+  .dm-l:hover{opacity:1;color:var(--d-acc)}
+  .dm-btn{display:inline-block;padding:.85rem 1.6rem;border-radius:999px;font-weight:700;text-decoration:none;
+          background:var(--d-acc);color:var(--d-btn);border:1px solid var(--d-acc);transition:background-color .2s,color .2s}
+  .dm-btn:hover{background:transparent;color:var(--d-acc)}
+  .dm-hero{padding-block:clamp(3.5rem,9vw,7rem)}
+  .dm-hero h1{font-size:clamp(2.6rem,7vw,5.4rem);letter-spacing:-.02em;max-width:14ch}
+  .dm-hero p{color:var(--d-soft);max-width:46ch;margin:1.4rem 0 1.8rem;font-size:1.05rem}
+  .dm-sec{padding-block:clamp(3rem,7vw,5.5rem);border-top:1px solid var(--d-line)}
+  .dm-sec h2{font-size:clamp(1.9rem,4vw,3rem);margin-bottom:2rem}
+  .dm-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  .dm-card{background:var(--d-card);border-radius:10px;padding:1.5rem}
+  .dm-card h3{margin-bottom:.4rem}
+  .dm-card p{color:var(--d-soft);font-size:.97rem}
+  .dm-line{display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;border-top:1px solid var(--d-line)}
+  .dm-line:last-child{border-bottom:1px solid var(--d-line)}
+  .dm-line b{font-family:var(--d-hf);font-weight:var(--d-hw);font-size:1.15rem}
+  .dm-d{display:block;color:var(--d-soft);font-size:.92rem;font-weight:400;font-family:var(--sans)}
+  .dm-price{color:var(--d-acc);font-family:var(--d-hf);font-weight:var(--d-hw);white-space:nowrap}
+  .dm-tile{aspect-ratio:4/3;border-radius:10px;display:flex;align-items:flex-end;padding:1rem;font-weight:600;font-size:.9rem;
+           background:var(--d-card);border:1px solid var(--d-line)}
+  .dm-note{color:var(--d-soft);font-size:.9rem;margin-top:1.2rem}
+  .dm-cta{background:var(--d-card);border-radius:14px;padding:clamp(1.8rem,5vw,3.2rem);text-align:center}
+  .dm-cta h2{margin-bottom:1rem}
+  .dm-cta p{color:var(--d-soft);margin:0 auto 1.6rem;max-width:44ch}
+  .dm-foot{padding:2rem 0;color:var(--d-soft);font-size:.9rem;border-top:1px solid var(--d-line)}
+  .dm-foot a{color:var(--d-acc)}
+  @media (max-width:760px){.dm-grid3{grid-template-columns:1fr}.dm-top ul{display:none}}
+  @media (min-width:761px) and (max-width:960px){.dm-grid3{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+
+<body>
+<noscript><style>@media (max-width:860px){.menu-btn{display:none}#site-nav{display:flex;position:static;height:auto;padding:1rem var(--pad)}#site-nav .l{font-size:1.2rem}}</style><p class="noscript">Some features need JavaScript. You can still reach us on WhatsApp: +91 76348 44125.</p></noscript>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap bar-in">
+    <a class="brand" href="#home" aria-label="DUSKKIN home">DUSKKIN<sup>&reg;</sup></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" aria-label="Main">
+      <ul>
+        <li><a class="l" href="#services">Services</a></li>
+        <li><a class="l" href="#work">Our work</a></li>
+        <li><a class="l" href="#about">About</a></li>
+        <li><a class="l" href="#process">Process</a></li>
+        <li><a class="l" href="#pricing">Pricing</a></li>
+        <li><a class="l" href="#faq">FAQ</a></li>
+      </ul>
+      <a class="btn" href="#contact">Let's talk</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <!-- HOME -->
+  <section class="sec dark hero" id="home" style="padding-bottom:0">
+    <div class="wrap hero-copy">
+      <h1>Digital experiences.<br>Built for growth.</h1>
+      <div class="hero-side">
+        <p>We design and develop modern websites for businesses that want to stand out, connect with customers and grow online.</p>
+        <div class="btn-row">
+          <a class="btn" href="#work">Explore our work</a>
+          <a class="btn btn-ghost" href="#contact">Let's talk</a>
+        </div>
+      </div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="sun"></div>
+      <div class="wordmark"><span>D</span><span>U</span><span>S</span><span>K</span><span>K</span><span>I</span><span>N</span></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="sec light" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>What we build</h2>
+        <p class="lede">Four kinds of websites to start with. Each one is designed for phones first and sends enquiries straight to your WhatsApp.</p>
+      </div>
+      <ul class="rows">
+        <li class="row">
+          <h3>Restaurant websites</h3>
+          <p>Menus, reservations and online presence.</p>
+          <p class="soft">Menu, photos, location and a WhatsApp table enquiry.</p>
+        </li>
+        <li class="row">
+          <h3>Gym websites</h3>
+          <p>Memberships, trainers and enquiries.</p>
+          <p class="soft">Membership plans, trainer profiles, gallery and contact.</p>
+        </li>
+        <li class="row">
+          <h3>Business websites</h3>
+          <p>Professional websites for local shops.</p>
+          <p class="soft">Product catalogue, collections and WhatsApp orders.</p>
+        </li>
+        <li class="row">
+          <h3>Custom websites</h3>
+          <p>Custom solutions for unique business needs.</p>
+          <p class="soft">Salons, studios, clinics or anything else. Tell us what you need.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- OUR WORK -->
+  <section class="sec dark" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Our work</h2>
+        <p class="lede">Three working concept demos built to show what DUSKKIN can do. Open any of them. They are not real client projects.</p>
+      </div>
+      <div class="work-grid">
+        <figure class="work">
+          <a class="shot-link" href="#demo-restaurant" aria-label="Open the restaurant demo"><div class="shot t-rest" role="img" aria-label="Concept homepage for a restaurant website with a menu and a book a table button">
+            <div class="bar"><i></i><i></i><i></i></div>
+            <div class="mini">
+              <div class="mnav"><b>DUSKKIN Restaurant</b><span></span><span></span><span></span></div>
+              <div class="mhero"><h4>Dinner, booked in a tap.</h4><span class="mbtn">Book a table</span></div>
+              <div class="mgrid"><div>Menu</div><div>Gallery</div><div>Location</div></div>
+            </div>
+          </div></a>
+          <figcaption>
+            <h3>DUSKKIN Restaurant</h3><span class="tag">Concept demo</span>
+            <p>A restaurant homepage with menu, photos, location and a WhatsApp table enquiry.</p>
+            <a class="demo-link" href="#demo-restaurant">View the demo</a>
+          </figcaption>
+        </figure>
+
+        <figure class="work">
+          <a class="shot-link" href="#demo-gym" aria-label="Open the fitness demo"><div class="shot t-fit" role="img" aria-label="Concept homepage for a gym website with membership plans and trainers">
+            <div class="bar"><i></i><i></i><i></i></div>
+            <div class="mini">
+              <div class="mnav"><b>DUSKKIN Fitness</b><span></span><span></span><span></span></div>
+              <div class="mhero"><h4>Show up. Get stronger.</h4><span class="mbtn">Join today</span></div>
+              <div class="mgrid"><div>Plans</div><div>Trainers</div><div>Gallery</div></div>
+            </div>
+          </div></a>
+          <figcaption>
+            <h3>DUSKKIN Fitness</h3><span class="tag">Concept demo</span>
+            <p>A gym homepage with membership plans, trainer profiles, gallery and contact.</p>
+            <a class="demo-link" href="#demo-gym">View the demo</a>
+          </figcaption>
+        </figure>
+
+        <figure class="work">
+          <a class="shot-link" href="#demo-store" aria-label="Open the store demo"><div class="shot t-store" role="img" aria-label="Concept homepage for a clothing shop website with a product catalogue">
+            <div class="bar"><i></i><i></i><i></i></div>
+            <div class="mini">
+              <div class="mnav"><b>DUSKKIN Store</b><span></span><span></span><span></span></div>
+              <div class="mhero"><h4>The new collection is in.</h4><span class="mbtn">Shop on WhatsApp</span></div>
+              <div class="mgrid"><div>Shirts</div><div>Trousers</div><div>Blazers</div></div>
+            </div>
+          </div></a>
+          <figcaption>
+            <h3>DUSKKIN Store</h3><span class="tag">Concept demo</span>
+            <p>A clothing shop homepage with a product catalogue, collections and WhatsApp orders.</p>
+            <a class="demo-link" href="#demo-store">View the demo</a>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="sec light" id="about">
+    <div class="wrap split">
+      <div class="about">
+        <h2>More than just websites.</h2>
+        <p>DUSKKIN is a digital-first brand focused on creating thoughtful, modern and functional digital experiences for growing businesses.</p>
+        <p>Founded by Shadow Jain in Bihar, India. We design and build modern websites for restaurants, gyms, shops and growing local businesses.</p>
+      </div>
+      <p class="tagline">Your Vision. Our Digital Craft.</p>
+    </div>
+  </section>
+
+  <!-- WHY + PROCESS -->
+  <section class="sec dark" id="process">
+    <div class="wrap split">
+      <div class="why">
+        <h2 class="col-title">Why choose DUSKKIN</h2>
+        <ul>
+          <li>Modern and responsive designs.</li>
+          <li>A mobile-friendly experience.</li>
+          <li>Clean and functional development.</li>
+          <li>Clear communication.</li>
+          <li>Solutions based on your business needs.</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="col-title">Our process</h2>
+        <ol class="steps">
+          <li><h4>Discover</h4><p>We learn about your business and what you need.</p></li>
+          <li><h4>Design</h4><p>We shape the layout and the visual design.</p></li>
+          <li><h4>Develop</h4><p>We build the website with HTML, CSS and JavaScript.</p></li>
+          <li><h4>Deliver</h4><p>We test, put it online and hand it over to you.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="sec light" id="pricing">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Starting prices</h2>
+        <p class="lede">The final price depends on what your business needs. We agree the scope and the price with you before any work begins.</p>
+      </div>
+      <p class="offer"><b>Launch offer:</b> 30% off for our first 5 clients. Ask for it when you message us.</p>
+      <!-- Edit these prices anytime. They are starting points, not fixed rates. -->
+      <ul class="rows">
+        <li class="row"><h3>Basic one-page website</h3><p class="soft">One page with your services, photos and contact.</p><p class="price">&#8377;3,999 to &#8377;5,999</p></li>
+        <li class="row"><h3>Business website</h3><p class="soft">Several pages: home, services, gallery, about and contact.</p><p class="price">&#8377;7,999 to &#8377;12,999</p></li>
+        <li class="row"><h3>Advanced website</h3><p class="soft">Extra features, bigger catalogues and custom needs.</p><p class="price">&#8377;15,000 and up</p></li>
+        <li class="row"><h3>Monthly care plan</h3><p class="soft">Optional. Text and photo updates, small fixes and support after launch.</p><p class="price">&#8377;499 to &#8377;999 a month</p></li>
+      </ul>
+      <p class="note">Domain, hosting, maintenance and extra features are charged separately. Scope and payment terms are agreed in writing before work starts.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec dark" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Questions before you start</h2>
+        <p class="lede">Short answers to what business owners ask us first.</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>How do I get started?</summary>
+          <p>Fill in the form below or message us on WhatsApp. Tell us about your business and we will show you a concept homepage before you decide anything.</p>
+        </details>
+        <details>
+          <summary>Will my website work on phones?</summary>
+          <p>Yes. Every website is designed for phones first, then checked on larger screens.</p>
+        </details>
+        <details>
+          <summary>What do the starting prices include?</summary>
+          <p>They cover design and development of the website. Domain, hosting, maintenance and extra features are charged separately. We tell you each cost before work begins.</p>
+        </details>
+        <details>
+          <summary>When do I pay, and what do I get in writing?</summary>
+          <p>Scope, price and payment terms are agreed in writing before any work starts, so there are no surprises later.</p>
+        </details>
+        <details>
+          <summary>My business is not a restaurant, gym or shop. Can you still help?</summary>
+          <p>Yes. Our custom websites suit salons, studios, clinics and other local businesses. Tell us what you need.</p>
+        </details>
+        <details>
+          <summary>Are the websites in Our work real clients?</summary>
+          <p>No. They are concept demos we built to show our style. DUSKKIN is new, and we would rather say so than invent a client list.</p>
+        </details>
+        <details>
+          <summary>How will customers contact me through my website?</summary>
+          <p>Enquiry forms and buttons open WhatsApp with the customer's details already filled in, so messages reach you directly.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec dark" id="contact">
+    <div class="wrap split">
+      <div class="contact-info">
+        <h2>Let's build something great.</h2>
+        <p class="lede">DUSKKIN is new, and we say so. Send us a few details and we will show you a concept homepage for your business before you decide anything.</p>
+        <div class="btn-row">
+          <a class="btn" id="wa-direct" href="https://wa.me/917634844125?text=Hi%20DUSKKIN%2C%20I%27d%20like%20to%20talk%20about%20a%20website." target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+        <a class="num" href="tel:+917634844125">+91 76348 44125</a>
+      </div>
+
+      <form id="enquiry" novalidate>
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" aria-describedby="e-name">
+          <p class="err" id="e-name" hidden></p>
+        </div>
+        <div class="field">
+          <label for="f-biz">Business name</label>
+          <input id="f-biz" name="business" type="text" autocomplete="organization" aria-describedby="e-biz">
+          <p class="err" id="e-biz" hidden></p>
+        </div>
+        <div class="field">
+          <label for="f-phone">Phone or WhatsApp number</label>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number" aria-describedby="e-phone">
+          <p class="err" id="e-phone" hidden></p>
+        </div>
+        <div class="field">
+          <label for="f-type">Business type</label>
+          <select id="f-type" name="type" aria-describedby="e-type">
+            <option value="">Choose one</option>
+            <option>Restaurant or cafe</option>
+            <option>Gym or fitness studio</option>
+            <option>Clothing shop or boutique</option>
+            <option>Salon or beauty studio</option>
+            <option>Other</option>
+          </select>
+          <p class="err" id="e-type" hidden></p>
+        </div>
+        <div class="field">
+          <label for="f-req">Project requirements</label>
+          <textarea id="f-req" name="requirements" placeholder="Tell us what you want on your website." aria-describedby="e-req"></textarea>
+          <p class="err" id="e-req" hidden></p>
+        </div>
+        <a class="btn" id="send-wa" href="https://wa.me/917634844125" target="_blank" rel="noopener">Send on WhatsApp</a>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#home">DUSKKIN<sup>&reg;</sup></a>
+        <p>Your Vision. Our Digital Craft.</p>
+        <div class="foot-contact">
+          <a class="num" href="tel:+917634844125">+91 76348 44125</a>
+          <a href="https://wa.me/917634844125" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Our work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="legal">&copy; 2026 DUSKKIN. Founded by Shadow Jain. Bihar, India.</p>
+  </div>
+</footer>
+
+<!-- ============ CONCEPT DEMOS (open from "Our work") ============ -->
+<div class="demo d-rest" id="demo-restaurant" role="dialog" aria-modal="true" aria-label="Restaurant concept demo" data-title="DUSKKIN Restaurant" tabindex="-1" hidden>
+  <div class="dm-bar"><div class="dm-wrap"><span>Concept demo by DUSKKIN. Sample content, not a real business.</span><a href="#work">Back to DUSKKIN</a></div></div>
+  <header class="dm-wrap dm-top"><a class="dm-logo" href="#demo-restaurant" data-scroll="rest-top">DUSKKIN Restaurant</a>
+<nav aria-label="Demo menu"><ul><li><a class="dm-l" href="#demo-restaurant" data-scroll="rest-menu">Menu</a></li><li><a class="dm-l" href="#demo-restaurant" data-scroll="rest-gallery">Gallery</a></li><li><a class="dm-l" href="#demo-restaurant" data-scroll="rest-visit">Visit</a></li></ul></nav></header>
+<div id="rest-top">
+<section class="dm-hero"><div class="dm-wrap"><h1>Dinner, booked in a tap.</h1>
+<p>A warm neighbourhood kitchen with a short menu, cooked fresh each evening. Tap once and your table request reaches us on WhatsApp.</p>
+<a class="dm-btn" href="https://wa.me/917634844125?text=Hi%2C%20I%27d%20like%20to%20book%20a%20table%20for%202%20tonight%20at%208%20PM." target="_blank" rel="noopener">Book a table</a></div></section>
+
+<section class="dm-sec" id="rest-menu"><div class="dm-wrap"><h2>Menu</h2>
+<div class="dm-grid3">
+<div><h3 style="margin-bottom:1rem;color:var(--d-acc)">Starters</h3><ul>
+<li class="dm-line"><b>Paneer tikka<span class="dm-d">Charcoal grilled, mint chutney</span></b><span class="dm-price">&#8377;240</span></li>
+<li class="dm-line"><b>Crispy corn<span class="dm-d">Pepper, lime, spring onion</span></b><span class="dm-price">&#8377;180</span></li></ul></div>
+<div><h3 style="margin-bottom:1rem;color:var(--d-acc)">Mains</h3><ul>
+<li class="dm-line"><b>Dal makhani<span class="dm-d">Slow cooked overnight</span></b><span class="dm-price">&#8377;260</span></li>
+<li class="dm-line"><b>Chicken curry<span class="dm-d">House masala, jeera rice</span></b><span class="dm-price">&#8377;320</span></li></ul></div>
+<div><h3 style="margin-bottom:1rem;color:var(--d-acc)">Desserts</h3><ul>
+<li class="dm-line"><b>Gulab jamun<span class="dm-d">Two pieces, warm</span></b><span class="dm-price">&#8377;120</span></li>
+<li class="dm-line"><b>Kulfi<span class="dm-d">Pistachio or mango</span></b><span class="dm-price">&#8377;110</span></li></ul></div>
+</div><p class="dm-note">Sample dishes and prices. Your real menu goes here, and you can update it any time.</p></div></section>
+
+<section class="dm-sec" id="rest-gallery"><div class="dm-wrap"><h2>Gallery</h2>
+<div class="dm-grid3">
+<div class="dm-tile" style="background:linear-gradient(135deg,#6a3b24,#3B2520)">Your dining room photo</div>
+<div class="dm-tile" style="background:linear-gradient(135deg,#8a4a24,#3B2520)">Your signature dish photo</div>
+<div class="dm-tile" style="background:linear-gradient(135deg,#4b2a22,#6a3b24)">Your kitchen photo</div>
+</div></div></section>
+
+<section class="dm-sec" id="rest-visit"><div class="dm-wrap"><h2>Visit us</h2>
+<div class="dm-grid3">
+<div class="dm-card"><h3>Address</h3><p>Your street address and a map link go here.</p></div>
+<div class="dm-card"><h3>Opening hours</h3><p>Your daily timings go here, including weekends and holidays.</p></div>
+<div class="dm-card"><h3>Reservations</h3><p>Tap Book a table above. The message opens in WhatsApp with the details filled in.</p></div>
+</div></div></section>
+<section class="dm-sec"><div class="dm-wrap"><div class="dm-cta"><h2>Want a website like this?</h2><p>We build restaurant websites with a menu, photos, location and a WhatsApp table enquiry.</p><a class="dm-btn" href="https://wa.me/917634844125?text=Hi%20DUSKKIN%2C%20I%20saw%20the%20restaurant%20demo%20and%20want%20a%20website%20like%20it%20for%20my%20restaurant." target="_blank" rel="noopener">Talk to DUSKKIN on WhatsApp</a></div></div></section>
+</div>
+  <div class="dm-foot"><div class="dm-wrap">This page is a concept demo made by DUSKKIN. Names, prices and details are samples. <a href="#work">Back to DUSKKIN</a></div></div>
+</div>
+<div class="demo d-fit" id="demo-gym" role="dialog" aria-modal="true" aria-label="Gym concept demo" data-title="DUSKKIN Fitness" tabindex="-1" hidden>
+  <div class="dm-bar"><div class="dm-wrap"><span>Concept demo by DUSKKIN. Sample content, not a real business.</span><a href="#work">Back to DUSKKIN</a></div></div>
+  <header class="dm-wrap dm-top"><a class="dm-logo" href="#demo-gym" data-scroll="fit-top">DUSKKIN Fitness</a>
+<nav aria-label="Demo menu"><ul><li><a class="dm-l" href="#demo-gym" data-scroll="fit-plans">Plans</a></li><li><a class="dm-l" href="#demo-gym" data-scroll="fit-trainers">Trainers</a></li><li><a class="dm-l" href="#demo-gym" data-scroll="fit-gallery">Gallery</a></li><li><a class="dm-l" href="#demo-gym" data-scroll="fit-contact">Contact</a></li></ul></nav></header>
+<div id="fit-top">
+<section class="dm-hero"><div class="dm-wrap"><h1>Show up. Get stronger.</h1>
+<p>Strength training, cardio and coaching under one roof. Pick a plan, message us, and start this week.</p>
+<a class="dm-btn" href="https://wa.me/917634844125?text=Hi%2C%20I%27d%20like%20to%20join%20the%20gym.%20Please%20share%20the%20plan%20details." target="_blank" rel="noopener">Join today</a></div></section>
+
+<section class="dm-sec" id="fit-plans"><div class="dm-wrap"><h2>Membership plans</h2>
+<div class="dm-grid3">
+<div class="dm-card"><h3>Monthly</h3><p class="dm-price" style="font-size:1.8rem;margin:.4rem 0">&#8377;999</p><p>Full gym access. Good for trying us out.</p></div>
+<div class="dm-card"><h3>Quarterly</h3><p class="dm-price" style="font-size:1.8rem;margin:.4rem 0">&#8377;2,499</p><p>Three months of access with a starter workout plan.</p></div>
+<div class="dm-card"><h3>Yearly</h3><p class="dm-price" style="font-size:1.8rem;margin:.4rem 0">&#8377;7,999</p><p>Twelve months of access with trainer check-ins.</p></div>
+</div><p class="dm-note">Sample plans and prices. Your real plans go here.</p></div></section>
+
+<section class="dm-sec" id="fit-trainers"><div class="dm-wrap"><h2>Trainers</h2>
+<div class="dm-grid3">
+<div class="dm-card"><h3>Trainer name</h3><p>Strength and muscle building. Add experience and certifications here.</p></div>
+<div class="dm-card"><h3>Trainer name</h3><p>Weight loss and cardio. Add experience and certifications here.</p></div>
+<div class="dm-card"><h3>Trainer name</h3><p>Beginners and mobility. Add experience and certifications here.</p></div>
+</div></div></section>
+
+<section class="dm-sec" id="fit-gallery"><div class="dm-wrap"><h2>Inside the gym</h2>
+<div class="dm-grid3">
+<div class="dm-tile" style="background:linear-gradient(135deg,#3a3f45,#262A2E)">Your weights area photo</div>
+<div class="dm-tile" style="background:linear-gradient(135deg,#5a2a22,#262A2E)">Your cardio area photo</div>
+<div class="dm-tile" style="background:linear-gradient(135deg,#2e3338,#3a3f45)">Your classes photo</div>
+</div></div></section>
+
+<section class="dm-sec" id="fit-contact"><div class="dm-wrap"><h2>Find us</h2>
+<div class="dm-grid3">
+<div class="dm-card"><h3>Address</h3><p>Your address and a map link go here.</p></div>
+<div class="dm-card"><h3>Timings</h3><p>Your morning and evening batch timings go here.</p></div>
+<div class="dm-card"><h3>Free trial</h3><p>Tap Join today to ask about a trial session on WhatsApp.</p></div>
+</div></div></section>
+<section class="dm-sec"><div class="dm-wrap"><div class="dm-cta"><h2>Want a website like this?</h2><p>We build gym websites with plans, trainer profiles, a gallery and a WhatsApp enquiry.</p><a class="dm-btn" href="https://wa.me/917634844125?text=Hi%20DUSKKIN%2C%20I%20saw%20the%20gym%20demo%20and%20want%20a%20website%20like%20it%20for%20my%20gym." target="_blank" rel="noopener">Talk to DUSKKIN on WhatsApp</a></div></div></section>
+</div>
+  <div class="dm-foot"><div class="dm-wrap">This page is a concept demo made by DUSKKIN. Names, prices and details are samples. <a href="#work">Back to DUSKKIN</a></div></div>
+</div>
+<div class="demo d-store" id="demo-store" role="dialog" aria-modal="true" aria-label="Clothing shop concept demo" data-title="DUSKKIN Store" tabindex="-1" hidden>
+  <div class="dm-bar"><div class="dm-wrap"><span>Concept demo by DUSKKIN. Sample content, not a real business.</span><a href="#work">Back to DUSKKIN</a></div></div>
+  <header class="dm-wrap dm-top"><a class="dm-logo" href="#demo-store" data-scroll="store-top">DUSKKIN Store</a>
+<nav aria-label="Demo menu"><ul><li><a class="dm-l" href="#demo-store" data-scroll="store-shirts">Shirts</a></li><li><a class="dm-l" href="#demo-store" data-scroll="store-trousers">Trousers</a></li><li><a class="dm-l" href="#demo-store" data-scroll="store-blazers">Blazers</a></li><li><a class="dm-l" href="#demo-store" data-scroll="store-how">How to order</a></li></ul></nav></header>
+<div id="store-top">
+<section class="dm-hero"><div class="dm-wrap"><h1>The new collection is in.</h1>
+<p>Shirts, trousers and blazers for every occasion. See something you like and order it on WhatsApp.</p>
+<a class="dm-btn" href="#demo-store" data-scroll="store-shirts">Shop the collection</a></div></section>
+
+<section class="dm-sec" id="store-shirts"><div class="dm-wrap"><h2>Shirts</h2><div class="dm-grid3">
+<div class="dm-card"><div class="dm-tile" style="background:linear-gradient(135deg,#c9c1ae,#b8ae97);border:0;margin-bottom:1rem">Product photo</div><h3>Linen shirt</h3><p class="dm-price" style="margin:.3rem 0 1rem">&#8377;1,299</p><a class="dm-btn" style="padding:.6rem 1.2rem;font-size:.9rem" href="https://wa.me/917634844125?text=Hi%2C%20I%27d%20like%20to%20order%20the%20Linen%20shirt%20%28Rs%201%2C299%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+<div class="dm-card"><div class="dm-tile" style="background:linear-gradient(135deg,#aab6c4,#8e9cae);border:0;margin-bottom:1rem">Product photo</div><h3>Oxford shirt</h3><p class="dm-price" style="margin:.3rem 0 1rem">&#8377;1,499</p><a class="dm-btn" style="padding:.6rem 1.2rem;font-size:.9rem" href="https://wa.me/917634844125?text=Hi%2C%20I%27d%20like%20to%20order%20the%20Oxford%20shirt%20%28Rs%201%2C499%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+<div class="dm-card"><div class="dm-tile" style="background:linear-gradient(135deg,#c8a58a,#a98468);border:0;margin-bottom:1rem">Product photo</div><h3>Printed shirt</h3><p class="dm-price" style="margin:.3rem 0 1rem">&#8377;1,199</p><a class="dm-btn" style="padding:.6rem 1.2rem;font-size:.9rem" href="https://wa.me/917634844125?text=Hi%2C%20I%27d%20like%20to%20order%20the%20Printed%20shirt%20%28Rs%201%2C199%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+</div><p class="dm-note">Sample products and prices. Your real catalogue goes here.</p></div></section>
+
+<section class="dm-sec" id="store-trousers"><div class="dm-wrap"><h2>Trousers</h2><div class="dm-grid3">
+<div class="dm-card"><div class="dm-tile" style="background:linear-gradient(135deg,#b9a98a,#9c8c6e);border:0;margin-bottom:1rem">Product photo</div><h3>Chinos</h3><p class="dm-price" style="margin:.3rem 0 1rem">&#8377;1,599</p><a class="dm-btn" style="padding:.6rem 1.2rem;font-size:.9rem" href="https://wa.me/917634844125?text=Hi%2C%20I%27d%20like%20to%20order%20the%20Chinos%20%28Rs%201%2C599%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+<div class="dm-card"><div class="dm-tile" style="background:linear-gradient(135deg,#6f737a,#52565c);border:0;margin-bottom:1rem">Product photo</div><h3>Formal trousers</h3><p class="dm-price" style="margin:.3rem 0 1rem">&#8377;1,799</p><a class="dm-btn" style="padding:.6rem 1.2rem;font-size:.9rem" href="https://wa.me/917634844125?text=Hi%2C%20I%27d%20like%20to%20order%20the%20Formal%20trousers%20%28Rs%201%2C799%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+<div class="dm-card"><div class="dm-tile" style="background:linear-gradient(135deg,#8a9378,#6e7760);border:0;margin-bottom:1rem">Product photo</div><h3>Cargo pants</h3><p class="dm-price" style="margin:.3rem 0 1rem">&#8377;1,699</p><a class="dm-btn" style="padding:.6rem 1.2rem;font-size:.9rem" href="https://wa.me/917634844125?text=Hi%2C%20I%27d%20like%20to%20order%20the%20Cargo%20pants%20%28Rs%201%2C699%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+</div></div></section>
+
+<section class="dm-sec" id="store-blazers"><div class="dm-wrap"><h2>Blazers</h2><div class="dm-grid3">
+<div class="dm-card"><div class="dm-tile" style="background:linear-gradient(135deg,#3d4350,#2b303a);border:0;margin-bottom:1rem">Product photo</div><h3>Classic blazer</h3><p class="dm-price" style="margin:.3rem 0 1rem">&#8377;3,999</p><a class="dm-btn" style="padding:.6rem 1.2rem;font-size:.9rem" href="https://wa.me/917634844125?text=Hi%2C%20I%27d%20like%20to%20order%20the%20Classic%20blazer%20%28Rs%203%2C999%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+<div class="dm-card"><div class="dm-tile" style="background:linear-gradient(135deg,#7b6a58,#5f5042);border:0;margin-bottom:1rem">Product photo</div><h3>Casual blazer</h3><p class="dm-price" style="margin:.3rem 0 1rem">&#8377;3,499</p><a class="dm-btn" style="padding:.6rem 1.2rem;font-size:.9rem" href="https://wa.me/917634844125?text=Hi%2C%20I%27d%20like%20to%20order%20the%20Casual%20blazer%20%28Rs%203%2C499%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+<div class="dm-card"><div class="dm-tile" style="background:linear-gradient(135deg,#6b2b3a,#4a1d29);border:0;margin-bottom:1rem">Product photo</div><h3>Festive blazer</h3><p class="dm-price" style="margin:.3rem 0 1rem">&#8377;4,999</p><a class="dm-btn" style="padding:.6rem 1.2rem;font-size:.9rem" href="https://wa.me/917634844125?text=Hi%2C%20I%27d%20like%20to%20order%20the%20Festive%20blazer%20%28Rs%204%2C999%29." target="_blank" rel="noopener">Order on WhatsApp</a></div>
+</div></div></section>
+
+<section class="dm-sec" id="store-how"><div class="dm-wrap"><h2>How to order</h2>
+<div class="dm-grid3">
+<div class="dm-card"><h3>1. Pick</h3><p>Choose a product and tap Order on WhatsApp.</p></div>
+<div class="dm-card"><h3>2. Confirm</h3><p>Send your size and address in the chat. We confirm availability.</p></div>
+<div class="dm-card"><h3>3. Receive</h3><p>Pay as agreed and get it at your door or pick it up in store.</p></div>
+</div></div></section>
+<section class="dm-sec"><div class="dm-wrap"><div class="dm-cta"><h2>Want a website like this?</h2><p>We build shop websites with a product catalogue, collections and WhatsApp orders.</p><a class="dm-btn" href="https://wa.me/917634844125?text=Hi%20DUSKKIN%2C%20I%20saw%20the%20store%20demo%20and%20want%20a%20website%20like%20it%20for%20my%20shop." target="_blank" rel="noopener">Talk to DUSKKIN on WhatsApp</a></div></div></section>
+</div>
+  <div class="dm-foot"><div class="dm-wrap">This page is a concept demo made by DUSKKIN. Names, prices and details are samples. <a href="#work">Back to DUSKKIN</a></div></div>
+</div>
+
+<a class="wa-float" id="wa-float" href="https://wa.me/917634844125?text=Hi%20DUSKKIN%2C%20I%27d%20like%20to%20talk%20about%20a%20website." target="_blank" rel="noopener" aria-label="Chat with DUSKKIN on WhatsApp">WhatsApp</a>
+
+<script>
+  // Change this one number to update where enquiries are sent (country code + number, no + or spaces).
+  const WHATSAPP_NUMBER = "917634844125";
+
+  // ---------- Mobile menu ----------
+  const menuBtn = document.querySelector(".menu-btn");
+  const nav = document.getElementById("site-nav");
+
+  function setMenu(open) {
+    nav.classList.toggle("open", open);
+    document.body.classList.toggle("menu-open", open);
+    menuBtn.setAttribute("aria-expanded", String(open));
+    menuBtn.textContent = open ? "Close" : "Menu";
+  }
+  menuBtn.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+  nav.addEventListener("click", (e) => { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
+  window.matchMedia("(min-width: 861px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
+
+  // ---------- Enquiry form ----------
+  const form = document.getElementById("enquiry");
+  const statusEl = document.getElementById("status");
+
+  const rules = {
+    name:  { el: "f-name",  err: "e-name",  check: v => v.trim().length >= 2, msg: "Enter your name." },
+    biz:   { el: "f-biz",   err: "e-biz",   check: v => v.trim().length >= 2, msg: "Enter your business name." },
+    phone: { el: "f-phone", err: "e-phone", check: v => cleanPhone(v) !== null, msg: "Enter a valid 10-digit mobile number." },
+    type:  { el: "f-type",  err: "e-type",  check: v => v !== "", msg: "Choose your business type." },
+    req:   { el: "f-req",   err: "e-req",   check: v => v.trim().length >= 10, msg: "Tell us a little more, at least 10 characters." }
+  };
+
+  function cleanPhone(v) {
+    let d = v.replace(/\D/g, "");
+    if (d.length === 12 && d.startsWith("91")) d = d.slice(2);
+    else if (d.length === 11 && d.startsWith("0")) d = d.slice(1);
+    return /^[6-9]\d{9}$/.test(d) ? d : null;
+  }
+
+  function showError(rule, show) {
+    const input = document.getElementById(rule.el);
+    const err = document.getElementById(rule.err);
+    input.setAttribute("aria-invalid", show ? "true" : "false");
+    err.hidden = !show;
+    err.textContent = show ? rule.msg : "";
+  }
+
+  Object.values(rules).forEach(rule => {
+    const input = document.getElementById(rule.el);
+    input.addEventListener("input", () => { if (input.getAttribute("aria-invalid") === "true") showError(rule, !rule.check(input.value)); });
+  });
+
+  const sendBtn = document.getElementById("send-wa");
+
+  function validateAll() {
+    let firstBad = null;
+    Object.values(rules).forEach(rule => {
+      const input = document.getElementById(rule.el);
+      const ok = rule.check(input.value);
+      showError(rule, !ok);
+      if (!ok && !firstBad) firstBad = input;
+    });
+    return firstBad;
+  }
+
+  function buildUrl() {
+    const v = id => document.getElementById(id).value.trim();
+    const message =
+      "Hi DUSKKIN, I'd like a website.\n" +
+      "Name: " + v("f-name") + "\n" +
+      "Business: " + v("f-biz") + "\n" +
+      "Business type: " + v("f-type") + "\n" +
+      "Phone: " + cleanPhone(v("f-phone")) + "\n" +
+      "Requirements: " + v("f-req");
+    return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
+  }
+
+  function refreshLink() {
+    sendBtn.href = cleanPhone(document.getElementById("f-phone").value) ? buildUrl() : "https://wa.me/" + WHATSAPP_NUMBER;
+  }
+  form.addEventListener("input", refreshLink);
+  form.addEventListener("change", refreshLink);
+
+  // The button is a real link, so it opens WhatsApp the same way the "Chat on WhatsApp" link does.
+  sendBtn.addEventListener("click", (e) => {
+    statusEl.textContent = "";
+    const bad = validateAll();
+    if (bad) {
+      e.preventDefault();
+      bad.focus();
+      statusEl.textContent = "Please fix the highlighted fields.";
+      return;
+    }
+    const url = buildUrl();
+    sendBtn.href = url;
+    statusEl.innerHTML = 'Opening WhatsApp with your details. If it does not open, <a href="' + url + '" target="_blank" rel="noopener" style="color:var(--gold);font-weight:700">tap here</a>.';
+  });
+
+  // Pressing Enter inside a field does the same thing as tapping the button.
+  form.addEventListener("submit", (e) => { e.preventDefault(); sendBtn.click(); });
+
+  // ---------- Keep every WhatsApp link on the one number above ----------
+  const waGreeting = encodeURIComponent("Hi DUSKKIN, I'd like to talk about a website.");
+  document.getElementById("wa-float").href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + waGreeting;
+  document.getElementById("wa-direct").href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + waGreeting;
+
+  // ---------- Highlight the current section in the menu ----------
+  const navLinks = [...document.querySelectorAll("#site-nav .l")];
+  const watched = navLinks.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+  if ("IntersectionObserver" in window) {
+    const spy = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        navLinks.forEach(a => a.removeAttribute("aria-current"));
+        const hit = navLinks.find(a => a.getAttribute("href") === "#" + en.target.id);
+        if (hit) hit.setAttribute("aria-current", "true");
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    watched.forEach(sec => spy.observe(sec));
+
+    // Hide the floating WhatsApp button while the contact section is on screen
+    const floatBtn = document.getElementById("wa-float");
+    new IntersectionObserver((entries) => {
+      floatBtn.classList.toggle("away", entries[0].isIntersecting);
+    }, { threshold: 0.15 }).observe(document.getElementById("contact"));
+  }
+
+  // ---------- Concept demos: open inside this page, no separate files ----------
+  // Each demo is a full-screen view reached by a link like #demo-restaurant.
+  // The browser Back button, the "Back to DUSKKIN" link and the Escape key all close it.
+  const demoViews = [...document.querySelectorAll(".demo")];
+  const pageTitle = document.title;
+  const lockEls = [...document.querySelectorAll("body > header, body > main, body > footer, body > .skip, #wa-float")];
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function routeDemo() {
+    const id = location.hash.slice(1);
+    const target = demoViews.find(d => d.id === id) || null;
+    demoViews.forEach(d => { d.hidden = d !== target; });
+    document.body.classList.toggle("demo-open", !!target);
+    lockEls.forEach(el => target ? el.setAttribute("inert", "") : el.removeAttribute("inert"));
+    if (target) {
+      document.title = target.dataset.title + " | DUSKKIN concept demo";
+      target.scrollTop = 0;
+      target.focus({ preventScroll: true });
+    } else {
+      document.title = pageTitle;
+    }
+  }
+  window.addEventListener("hashchange", routeDemo);
+  routeDemo();
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && document.body.classList.contains("demo-open")) location.hash = "#work";
+  });
+
+  // In-demo menu links scroll inside the demo instead of changing the page address
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("[data-scroll]");
+    if (!a) return;
+    e.preventDefault();
+    const t = document.getElementById(a.dataset.scroll);
+    if (t) t.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+  });
+
+  // One number for the whole page: every WhatsApp link (including demos) uses WHATSAPP_NUMBER
+  document.querySelectorAll('a[href^="https://wa.me/"]').forEach(a => {
+    a.href = a.href.replace(/wa\.me\/\d+/, "wa.me/" + WHATSAPP_NUMBER);
+  });
+</script>
+</body>
+</html>
